@@ -1,0 +1,52 @@
+# Sales Data Analysis – Final Report
+
+## Introduction
+This report presents the analysis of a sales dataset using Python.
+The objective is to extract meaningful insights and present them
+using both numerical analysis and visualizations.
+
+---
+
+## Dataset Description
+- Dataset Name: sales_data.csv
+- Rows: 100
+- Columns: 5
+- Description: Contains product-wise sales information
+
+---
+
+## Data Analysis Process
+
+### Data Loading
+The dataset was loaded using Pandas `read_csv()` function.
+
+### Data Cleaning
+Missing values were handled and duplicate entries were removed
+to ensure accurate analysis.
+
+### Data Analysis
+The following metrics were calculated:
+- Total Sales
+- Average Sales
+- Highest Sales
+- Lowest Sales
+- Best-Selling Product
+
+### Data Visualization
+Two types of charts were created:
+- Bar Chart: Sales by Product
+- Pie Chart: Sales Distribution by Product
+
+---
+
+## Key Insights
+- One product contributes the highest share of total sales
+- Sales distribution varies significantly across products
+- Visualization helps in understanding trends quickly
+
+---
+
+## Conclusion
+The project successfully demonstrates a complete data analysis pipeline.
+It highlights how raw data can be transformed into meaningful insights
+using Python and visualization techniques.
